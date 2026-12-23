@@ -18,13 +18,13 @@ Zero-dependency W3C `manifest.webmanifest` compiler, offline `sw.js` generator, 
 | Python 3.9+ stdlib only | 0 runtime (`pyproject.toml`) | 101-test `pytest` suite | 13 tools + 3 prompts, JSON-RPC 2.0 `stdio` |
 
 - **Local Workstation**: `http://127.0.0.1:8100`
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/pwa-manifest-builder](https://zoth.nullai.tech/tools/pwa-manifest-builder)
-- **Repository**: [https://github.com/1nc0gn30/pwa-manifest-builder](https://github.com/1nc0gn30/pwa-manifest-builder)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/pwa-manifest-builder](https://zoth.tech/tools/pwa-manifest-builder)
+- **Repository**: [https://github.com/NullAITech/pwa-manifest-builder](https://github.com/NullAITech/pwa-manifest-builder)
 
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/pwa-manifest-builder.git
+git clone https://github.com/NullAITech/pwa-manifest-builder.git
 cd pwa-manifest-builder
 pip install -e .
 
